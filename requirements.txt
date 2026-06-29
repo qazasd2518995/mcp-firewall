@@ -1,0 +1,4 @@
+# Core scanner/pinning/results are stdlib-only.
+# requests + python-dotenv are only needed for the optional --judge LLM layer.
+requests>=2.31
+python-dotenv>=1.0
